@@ -1,7 +1,7 @@
 // Service worker: mở app nhanh + mở được khi mạng chập chờn.
 // MẠNG TRƯỚC (luôn lấy bản mới nhất nếu có mạng), mất mạng mới dùng bản đã lưu.
 // Không đụng tới lệnh gọi máy chủ (POST tới script.google.com) — dữ liệu luôn là dữ liệu thật.
-const CACHE = "sbw-2d91ff5fc1";
+const CACHE = "sbw-1a8423c707";
 const SHELL = ["./", "./index.html", "./app.html", "./config.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-180.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener("activate", e => {
